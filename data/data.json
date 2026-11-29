@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-11-29T01:14:12.161988+00:00",
+  "generated_at": "2026-11-29T13:20:11.792872+00:00",
   "count": 423,
   "source_count": 10,
   "items": [
+    {
+      "title": "EB-5 Reserved Categories Remain Current: December Visa Bulletin Keeps Concurrent Filing Open",
+      "url": "https://wolfsdorf.com/eb-5-reserved-categories-remain-current-december-visa-bulletin-keeps-concurrent-filing-open/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-11-29T02:32:09+00:00",
+      "summary": "Reduced immigrant visa issuance has prompted the Department of State to advance dates in several employment and family categories so available fiscal year 2027 visa numbers can be used",
+      "categories": [
+        "green_card"
+      ],
+      "actionable": false
+    },
     {
       "title": "December 2026 Visa Bulletin",
       "url": "https://www.murthy.com/2026/11/27/december-2026-visa-bulletin/",
@@ -480,18 +492,6 @@
       "summary": "UK \u2013 Reforms to Settlement Policy | Mandatory Multi-Factor Authentication for SMS Accounts The post UK \u2013 Reforms to Settlement Policy | Mandatory Multi-Factor Authentication for SMS Accounts appeared first on WR Immigration .",
       "categories": [
         "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "The Immigration Brief Podcast | The $100,000 OPT Question for Students and Employers",
-      "url": "https://wolfsdorf.com/proposed-100000-opt-fees-students-employers/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-11-04T20:37:47+00:00",
-      "summary": "The transcript version of our podcast covering key U.S",
-      "categories": [
-        "opt"
       ],
       "actionable": false
     },
