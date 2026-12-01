@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-11-30T21:23:11.722934+00:00",
+  "generated_at": "2026-12-01T15:59:39.830153+00:00",
   "count": 423,
   "source_count": 10,
   "items": [
+    {
+      "title": "Passport After Naturalization: How New Citizens Get a First U.S. Passport",
+      "url": "https://citizenpath.com/passport-after-naturalization/",
+      "source": "rss:citizenpath",
+      "source_trust": "analysis",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "summary": "A U.S",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "EB-5 Reserved Categories Remain Current: December Visa Bulletin Keeps Concurrent Filing Open",
       "url": "https://wolfsdorf.com/eb-5-reserved-categories-remain-current-december-visa-bulletin-keeps-concurrent-filing-open/",
@@ -672,18 +684,6 @@
       "summary": "A grand jury returned an indictment charging Sandra Madeline Watson, 59, of Louisville, with illegal voting by an alien in a federal election.",
       "categories": [
         "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "I-485 Instructions: How to Fill Out Each Part of the Form",
-      "url": "https://citizenpath.com/i-485-instructions/",
-      "source": "rss:citizenpath",
-      "source_trust": "analysis",
-      "published_at": "2026-10-20T13:00:00+00:00",
-      "summary": "Get simple, step-by-step I-485 instructions: what each of the 14 parts asks, what to gather first, and common mistakes to avoid.\u2026 Continue Reading \u2192 The post I-485 Instructions: How to Fill Out Each Part of the Form appeared first on CitizenPath .",
-      "categories": [
-        "green_card"
       ],
       "actionable": false
     },
