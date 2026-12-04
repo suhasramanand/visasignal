@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-03T18:08:01.441067+00:00",
-  "count": 423,
+  "generated_at": "2026-12-04T10:14:51.958156+00:00",
+  "count": 422,
   "source_count": 10,
   "items": [
+    {
+      "title": "WR Immigration News Digest",
+      "url": "https://wolfsdorf.com/wr-immigration-news-digest-20261203/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-03T21:07:36+00:00",
+      "summary": "For audio listeners, you can listen to our audio version of the News Digest here",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "USCIS Definition of \u201cDoing Business\u201d for EB1(c) Multinational Executive or Manager Cases",
       "url": "https://www.murthy.com/2026/12/03/aao-broadens-definition-of-doing-business-for-eb1c-multinational-executive-or-manager-cases/",
@@ -168,18 +180,6 @@
       "summary": "An employment-based green card starts with the right EB category",
       "categories": [
         "green_card"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "WR Immigration News Digest",
-      "url": "https://wolfsdorf.com/wr-immigration-news-digest-20261125/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-11-25T22:03:34+00:00",
-      "summary": "For audio listeners, you can listen to our audio version of the News Digest here",
-      "categories": [
-        "general"
       ],
       "actionable": false
     },
@@ -502,18 +502,6 @@
       "source_trust": "analysis",
       "published_at": "2026-11-04T21:21:33+00:00",
       "summary": "On September 30, 2026, Germany amended its Ukraine Residence Transition Regulation to extend temporary residence measures for eligible Ukrainian nationals into 2027 and 2028",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "France \u2013 Standardized Issuance of 12-month Talent Visas Across Jurisdictions",
-      "url": "https://wolfsdorf.com/france-standardized-issuance-of-12-month-talent-visas-across-jurisdictions/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-11-04T21:19:27+00:00",
-      "summary": "The French Ministry of Interior has instructed its consulates around the world to issue long-stay \u201cTalent\u201d visas as documents with a validity of 12 months in cases where the applicant intends to stay in France for more than a year.\u00a0\u00a0 Until now, consulates have issued \u201cTalent\u201d visas with an initial v",
       "categories": [
         "general"
       ],
