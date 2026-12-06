@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-05T17:10:18.256582+00:00",
+  "generated_at": "2026-12-06T01:40:13.327937+00:00",
   "count": 424,
   "source_count": 10,
   "items": [
+    {
+      "title": "DOL OIG Announces H1B and PERM Audit",
+      "url": "https://www.murthy.com/2026/12/05/dol-oig-announces-h1b-and-perm-audit/",
+      "source": "rss:murthy_law",
+      "source_trust": "analysis",
+      "published_at": "2026-12-05T18:50:48+00:00",
+      "summary": "On December 4, DOL OIG announced an audit targeting potential fraud and abuse in the H1B and PERM programs, with a focus on protecting U.S",
+      "categories": [
+        "h1b"
+      ],
+      "actionable": false
+    },
     {
       "title": "Chatting with Charlie | December 2026 Visa Bulletin Reaction",
       "url": "https://wolfsdorf.com/chatting-with-charlie-december-2026-visa-bulletin-reaction/",
@@ -252,18 +264,6 @@
       "summary": "The U.S",
       "categories": [
         "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "My spouse is changing their employer who is going to file a new change-of-employer H1B petition. Do I also need to file a new H-4 application for myself?",
-      "url": "https://www.murthy.com/2026/11/24/my-spouse-is-changing-their-employer-who-is-going-to-file-a-new-change-of-employer-h1b-petition-do-i-also-need-to-file-a-new-h-4-application-for-myself/",
-      "source": "rss:murthy_law",
-      "source_trust": "analysis",
-      "published_at": "2026-11-24T16:06:39+00:00",
-      "summary": "Answer Not necessarily",
-      "categories": [
-        "h1b"
       ],
       "actionable": false
     },
