@@ -1,8 +1,56 @@
 {
-  "generated_at": "2026-12-10T02:57:16.291310+00:00",
+  "generated_at": "2026-12-10T19:37:42.297819+00:00",
   "count": 426,
   "source_count": 10,
   "items": [
+    {
+      "title": "WR Immigration News Digest",
+      "url": "https://wolfsdorf.com/wr-immigration-news-digest-20261210/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-10T18:32:31+00:00",
+      "summary": "For audio listeners, you can listen to our audio version of the News Digest here",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "DHS Terminates Temporary Protected Status for Lebanon",
+      "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-temporary-protected-status-for-lebanon",
+      "source": "rss:uscis_news",
+      "source_trust": "official",
+      "published_at": "2026-12-10T16:52:42+00:00",
+      "summary": "Temporary Protected Status was always meant to be just that \u2013 temporary",
+      "categories": [
+        "general"
+      ],
+      "actionable": true
+    },
+    {
+      "title": "Understanding U.S. National vs U.S. Citizen Status",
+      "url": "https://citizenpath.com/american-citizenship-us-nationals/",
+      "source": "rss:citizenpath",
+      "source_trust": "analysis",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "summary": "U.S",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Intermittent Service Issues",
+      "url": "https://www.murthy.com/intermittent-service-issues",
+      "source": "rss:murthy_law",
+      "source_trust": "analysis",
+      "published_at": "2026-12-10T12:27:25+00:00",
+      "summary": "Please be advised that the Murthy Law Firm\u2019s services to communicate with our clients has been experiencing intermittent issues and may be temporarily unavailable",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "Rapid-Fire Wednesdays Podcast | December Visa Bulletin, Lebanon TPS & Student Worksite Visits",
       "url": "https://wolfsdorf.com/rapid-fire-wednesdays-podcast-december-visa-bulletin-lebanon-tps-student-worksite-visits/",
@@ -196,18 +244,6 @@
       "actionable": false
     },
     {
-      "title": "WR Immigration News Digest",
-      "url": "https://wolfsdorf.com/wr-immigration-news-digest-20261203/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-12-03T21:07:36+00:00",
-      "summary": "For audio listeners, you can listen to our audio version of the News Digest here",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
       "title": "USCIS Definition of \u201cDoing Business\u201d for EB1(c) Multinational Executive or Manager Cases",
       "url": "https://www.murthy.com/2026/12/03/aao-broadens-definition-of-doing-business-for-eb1c-multinational-executive-or-manager-cases/",
       "source": "rss:murthy_law",
@@ -262,18 +298,6 @@
       "source_trust": "analysis",
       "published_at": "2026-12-02T21:24:47+00:00",
       "summary": "Recent Department of Labor investigations are discussed by Murthy Law Firm attorneys in the Dec.2026 podcast for employers",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Can a Software or IT Position Qualify for TN Status?",
-      "url": "https://www.murthy.com/2026/12/02/can-a-software-or-it-position-qualify-for-tn-status/",
-      "source": "rss:murthy_law",
-      "source_trust": "analysis",
-      "published_at": "2026-12-02T15:58:28+00:00",
-      "summary": "A software or IT position does not automatically qualify a Canadian or Mexican professional for TN status",
       "categories": [
         "general"
       ],
@@ -556,18 +580,6 @@
       "actionable": false
     },
     {
-      "title": "Chatting with Charlie Webinar Series",
-      "url": "https://wolfsdorf.com/chattingwithcharlie/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-11-05T18:45:22+00:00",
-      "summary": "Former U.S",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
       "title": "Alien from Canada Charged with Falsely Claiming to be a US Citizen to Register to Vote",
       "url": "https://www.uscis.gov/newsroom/news-releases/alien-from-canada-charged-with-falsely-claiming-to-be-a-us-citizen-to-register-to-vote",
       "source": "rss:uscis_news",
@@ -622,18 +634,6 @@
       "source_trust": "official",
       "published_at": "2026-10-29T18:41:29+00:00",
       "summary": "Under the leadership of President Donald J",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "K-3 Visa for Spouses: How It Works and Why It\u2019s Rarely Issued",
-      "url": "https://citizenpath.com/k3-visa-process/",
-      "source": "rss:citizenpath",
-      "source_trust": "analysis",
-      "published_at": "2026-10-29T13:00:00+00:00",
-      "summary": "The K-3 visa offers spouses of U.S",
       "categories": [
         "general"
       ],
