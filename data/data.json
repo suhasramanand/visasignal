@@ -1,8 +1,68 @@
 {
-  "generated_at": "2026-12-10T19:37:42.297819+00:00",
-  "count": 426,
+  "generated_at": "2026-12-11T10:12:28.718174+00:00",
+  "count": 430,
   "source_count": 10,
   "items": [
+    {
+      "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+      "source": "federal_register:uscis_rules",
+      "source_trust": "official",
+      "published_at": "2026-12-11",
+      "summary": "The Department of Homeland Security (\"DHS\") is terminating the Family Reunification Parole (\"FRP\") programs implemented in 2007, 2014, and 2023 (\"programs\") for aliens from Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras, and their immediate family members",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+      "source": "federal_register:dhs_rules",
+      "source_trust": "official",
+      "published_at": "2026-12-11",
+      "summary": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Protected: New Report Shows Immigrants in Mahoning Valley Region Paid $118.5 Million in Taxes, Held $317.3 Million in Spending Power in 2024",
+      "url": "https://www.americanimmigrationcouncil.org/press-release/immigrants-mahoning-valley-taxes-spending-power-2024/",
+      "source": "rss:american_immigration_council",
+      "source_trust": "analysis",
+      "published_at": "2026-12-10T23:21:46+00:00",
+      "summary": "There is no excerpt because this is a protected post",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "DHS Terminates Chain Migration Loopholes Prone to Fraud and Abuse, Threats to National Security",
+      "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-threats-to-national-security",
+      "source": "rss:uscis_news",
+      "source_trust": "official",
+      "published_at": "2026-12-10T21:21:19+00:00",
+      "summary": "Effective Dec",
+      "categories": [
+        "general"
+      ],
+      "actionable": true
+    },
+    {
+      "title": "Moving? Report Your New Address to USCIS Within 10 Days",
+      "url": "https://wolfsdorf.com/moving-report-your-new-address-to-uscis-within-10-days/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-10T19:52:21+00:00",
+      "summary": "At a Glance Most non-U.S",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "WR Immigration News Digest",
       "url": "https://wolfsdorf.com/wr-immigration-news-digest-20261210/",
@@ -316,12 +376,12 @@
       "actionable": false
     },
     {
-      "title": "Legal Groups Return to Court, Challenging Trump Administration\u2019s Fast-Track to Deportation",
+      "title": "Protected: Legal Groups Return to Court, Challenging Trump Administration\u2019s Fast-Track to Deportation",
       "url": "https://www.americanimmigrationcouncil.org/press-release/legal-groups-challenge-trump-immigration-appeals-rule/",
       "source": "rss:american_immigration_council",
       "source_trust": "analysis",
       "published_at": "2026-12-01T16:45:20+00:00",
-      "summary": "New Federal Rule Makes it Easier to Deport People Without Giving Them a Fair Chance to Appeal Dec 1, Washington DC \u2014 A coalition of legal service organizations is returning to federal court in an attempt to block a Trump administration rule that would make it dramatically harder for people facing de",
+      "summary": "There is no excerpt because this is a protected post",
       "categories": [
         "general"
       ],
@@ -958,18 +1018,6 @@
       "source_trust": "official",
       "published_at": "2026-09-25T17:22:11+00:00",
       "summary": "A Romanian alien admitted to conspiring with an American citizen to enter into a sham marriage so that she could obtain U.S",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Fifth Circuit Hears Major Case Over Right to Challenge Immigration Detention",
-      "url": "https://www.americanimmigrationcouncil.org/press-release/fifth-circuit-hears-major-case-over-right-to-challenge-immigration-detention/",
-      "source": "rss:american_immigration_council",
-      "source_trust": "analysis",
-      "published_at": "2026-09-24T17:00:37+00:00",
-      "summary": "Case will determine whether longtime U.S",
       "categories": [
         "general"
       ],
