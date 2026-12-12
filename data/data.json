@@ -1,8 +1,92 @@
 {
-  "generated_at": "2026-12-11T10:12:28.718174+00:00",
-  "count": 430,
+  "generated_at": "2026-12-12T05:50:23.237808+00:00",
+  "count": 431,
   "source_count": 10,
   "items": [
+    {
+      "title": "WR Immigration Announces Jennie Liu\u2019s and Laura Bloniarz\u2019s Elevation to Partner",
+      "url": "https://wolfsdorf.com/wr-immigration-announces-jennie-lius-and-laura-bloniarzs-elevation-to-partner/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-11T22:38:37+00:00",
+      "summary": "WR Immigration is pleased to announce Jennie Liu and Laura Bloniarz as the firm\u2019s newest partners! Based in WR\u2019s Oakland office, Jennie advises startups, large technology companies, universities, and nonprofit organizations on employment-based and family-based immigration",
+      "categories": [
+        "green_card"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Federal Grand Jury Returns Indictment Against Two Louisville Men in Visa Fraud Conspiracy",
+      "url": "https://www.uscis.gov/newsroom/news-releases/federal-grand-jury-returns-indictment-against-two-louisville-men-in-visa-fraud-conspiracy",
+      "source": "rss:uscis_news",
+      "source_trust": "official",
+      "published_at": "2026-12-11T20:47:58+00:00",
+      "summary": "An indictment was returned on Dec",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "DOL Prevailing Wage Rule: What Employers Should Know",
+      "url": "https://wolfsdorf.com/dol-prevailing-wage-rule-what-employers-should-know/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-11T18:08:40+00:00",
+      "summary": "At a Glance Higher wage minimums: DOL\u2019s final rule raises prevailing wage levels for PERM, H-1B, H-1B1, and E-3 cases that rely on government Occupational Employment and Wage Statistics (OEWS) data",
+      "categories": [
+        "h1b"
+      ],
+      "actionable": true
+    },
+    {
+      "title": "Weekly Immigration News: Court Orders a Second Look at 44,000 Refused Immigrant Visas by March 19",
+      "url": "https://citizenpath.com/immigration-news/",
+      "source": "rss:citizenpath",
+      "source_trust": "analysis",
+      "published_at": "2026-12-11T17:13:00+00:00",
+      "summary": "Stay informed with our weekly immigration news roundup covering USCIS policy changes, court rulings, and other stories affecting immigrants.\u2026 Continue Reading \u2192 The post Weekly Immigration News: Court Orders a Second Look at 44,000 Refused Immigrant Visas by March 19 appeared first on CitizenPath .",
+      "categories": [
+        "green_card"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "The Immigration Brief Podcast | The Proposed PERM Labor Certification Overhaul",
+      "url": "https://wolfsdorf.com/the-immigration-brief-podcast-the-proposed-perm-labor-certification-overhaul/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-11T16:08:48+00:00",
+      "summary": "The transcript version of our podcast covering key U.S",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "New Consular Visa Vetting Criteria Under White House Proclamation",
+      "url": "https://www.murthy.com/2026/12/11/new-consular-visa-vetting-criteria-under-white-house-proclamation/",
+      "source": "rss:murthy_law",
+      "source_trust": "analysis",
+      "published_at": "2026-12-11T15:23:56+00:00",
+      "summary": "Under the Dec",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "NewsFlash! DOL Issues Final Rule Increasing Prevailing Wage Levels for H1B, H1B1, E-3, and PERM",
+      "url": "https://www.murthy.com/2026/12/11/newsflash-dol-issues-final-rule-increasing-prevailing-wage-levels-for-h1b-h1b1-e-3-and-perm/",
+      "source": "rss:murthy_law",
+      "source_trust": "analysis",
+      "published_at": "2026-12-11T14:40:28+00:00",
+      "summary": "Today, December 11, 2026, the U.S",
+      "categories": [
+        "h1b"
+      ],
+      "actionable": true
+    },
     {
       "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
       "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
@@ -22,18 +106,6 @@
       "source_trust": "official",
       "published_at": "2026-12-11",
       "summary": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Protected: New Report Shows Immigrants in Mahoning Valley Region Paid $118.5 Million in Taxes, Held $317.3 Million in Spending Power in 2024",
-      "url": "https://www.americanimmigrationcouncil.org/press-release/immigrants-mahoning-valley-taxes-spending-power-2024/",
-      "source": "rss:american_immigration_council",
-      "source_trust": "analysis",
-      "published_at": "2026-12-10T23:21:46+00:00",
-      "summary": "There is no excerpt because this is a protected post",
       "categories": [
         "general"
       ],
@@ -292,18 +364,6 @@
       "actionable": false
     },
     {
-      "title": "Weekly Immigration News: Mailing an Immigration Form? USCIS Just Changed the Address",
-      "url": "https://citizenpath.com/immigration-news/",
-      "source": "rss:citizenpath",
-      "source_trust": "analysis",
-      "published_at": "2026-12-04T17:01:18+00:00",
-      "summary": "Stay informed with our weekly immigration news roundup covering USCIS policy changes, court rulings, and other stories affecting immigrants.\u2026 Continue Reading \u2192 The post Weekly Immigration News: Mailing an Immigration Form? USCIS Just Changed the Address appeared first on CitizenPath .",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
       "title": "USCIS Definition of \u201cDoing Business\u201d for EB1(c) Multinational Executive or Manager Cases",
       "url": "https://www.murthy.com/2026/12/03/aao-broadens-definition-of-doing-business-for-eb1c-multinational-executive-or-manager-cases/",
       "source": "rss:murthy_law",
@@ -340,30 +400,6 @@
       "actionable": true
     },
     {
-      "title": "Senators Move to Block Fixed Admission Rule",
-      "url": "https://www.murthy.com/2026/12/02/senators-move-to-block-fixed-admission-rule/",
-      "source": "rss:murthy_law",
-      "source_trust": "analysis",
-      "published_at": "2026-12-02T21:31:38+00:00",
-      "summary": "A Senate resolution seeks to overturn a DHS rule establishing fixed admission periods and extension procedures for academic students, exchange visitors, and foreign media representatives",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "MurthyAudio: Recent Examples of DOL Compliance Investigations",
-      "url": "https://www.murthy.com/2026/12/02/murthyaudio-recent-examples-of-dol-compliance-investigations/",
-      "source": "rss:murthy_law",
-      "source_trust": "analysis",
-      "published_at": "2026-12-02T21:24:47+00:00",
-      "summary": "Recent Department of Labor investigations are discussed by Murthy Law Firm attorneys in the Dec.2026 podcast for employers",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
       "title": "Lebanon\u00a0TPS Remain in Effect While Employers Await Formal DHS Guidance",
       "url": "https://wolfsdorf.com/lebanon-tps-remain-in-effect-while-employers-await-formal-dhs-guidance/",
       "source": "rss:wr_immigration",
@@ -376,12 +412,12 @@
       "actionable": false
     },
     {
-      "title": "Protected: Legal Groups Return to Court, Challenging Trump Administration\u2019s Fast-Track to Deportation",
+      "title": "Legal Groups Return to Court, Challenging Trump Administration\u2019s Fast-Track to Deportation",
       "url": "https://www.americanimmigrationcouncil.org/press-release/legal-groups-challenge-trump-immigration-appeals-rule/",
       "source": "rss:american_immigration_council",
       "source_trust": "analysis",
       "published_at": "2026-12-01T16:45:20+00:00",
-      "summary": "There is no excerpt because this is a protected post",
+      "summary": "New Federal Rule Makes it Easier to Deport People Without Giving Them a Fair Chance to Appeal Dec 1, Washington DC \u2014 A coalition of legal service organizations is returning to federal court in an attempt to block a Trump administration rule that would make it dramatically harder for people facing de",
       "categories": [
         "general"
       ],
@@ -598,42 +634,6 @@
       "source_trust": "analysis",
       "published_at": "2026-11-09T18:20:47+00:00",
       "summary": "The States Index is a new interactive tool that examines the role of states in shaping immigration policy",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Chatting with Charlie: EB-5 Investor Outlook | November 2026 Visa Bulletin",
-      "url": "https://wolfsdorf.com/eb-5-investor-outlook-november-2026-visa-bulletin/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-11-06T21:41:17+00:00",
-      "summary": "The transcript version of our monthly EB-5 webinar",
-      "categories": [
-        "green_card"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "WR Immigration Recognized in the 2027 Edition of Best Law Firms\u00ae",
-      "url": "https://wolfsdorf.com/wr-immigration-recognized-in-the-2027-edition-of-best-law-firms/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-11-06T00:31:56+00:00",
-      "summary": "WR Immigration, a leading global immigration law firm, is proud to announce its recognition in the 2027 U.S",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Canada \u2013 Recent Changes to Express Entry CRS and OINP Award Additional Points to Eligible Foreign Nationals",
-      "url": "https://wolfsdorf.com/canada-recent-changes-to-express-entry-crs-and-oinp-award-additional-points-to-eligible-foreign-nationals/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-11-05T21:56:43+00:00",
-      "summary": "In Canada, recent changes to the Express Entry Comprehensive Ranking System (CRS) may expand permanent residence opportunities for eligible foreign nationals",
       "categories": [
         "general"
       ],
@@ -1018,6 +1018,18 @@
       "source_trust": "official",
       "published_at": "2026-09-25T17:22:11+00:00",
       "summary": "A Romanian alien admitted to conspiring with an American citizen to enter into a sham marriage so that she could obtain U.S",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Fifth Circuit Hears Major Case Over Right to Challenge Immigration Detention",
+      "url": "https://www.americanimmigrationcouncil.org/press-release/fifth-circuit-hears-major-case-over-right-to-challenge-immigration-detention/",
+      "source": "rss:american_immigration_council",
+      "source_trust": "analysis",
+      "published_at": "2026-09-24T17:00:37+00:00",
+      "summary": "Case will determine whether longtime U.S",
       "categories": [
         "general"
       ],
