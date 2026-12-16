@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-12-16T15:21:24.821394+00:00",
-  "count": 436,
+  "generated_at": "2026-12-16T23:01:44.056034+00:00",
+  "count": 437,
   "source_count": 10,
   "items": [
+    {
+      "title": "Rapid-Fire Wednesdays Podcast | Prevailing Wage Changes, Address Reporting & Lebanon TPS",
+      "url": "https://wolfsdorf.com/rapid-fire-wednesdays-podcast-prevailing-wage-changes-address-reporting-lebanon-tps/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-16T22:07:25+00:00",
+      "summary": "The transcript version of our weekly Q&A for corporate immigration professionals",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "DHS Terminates Temporary Protected Status for Sudan",
+      "url": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan",
+      "source": "rss:uscis_alerts",
+      "source_trust": "official",
+      "published_at": "2026-12-16T17:56:23+00:00",
+      "summary": "The Department of Homeland Security has posted a Federal Register notice announcing the termination of the designation of Temporary Protected Status (TPS) for Sudan, effective Feb",
+      "categories": [
+        "general"
+      ],
+      "actionable": true
+    },
+    {
+      "title": "Using Mandamus Delay Lawsuits to Address H-4 EAD Processing Delays",
+      "url": "https://www.murthy.com/2026/12/16/using-mandamus-delay-lawsuits-to-address-h-4-ead-processing-delays/",
+      "source": "rss:murthy_law",
+      "source_trust": "analysis",
+      "published_at": "2026-12-16T16:56:24+00:00",
+      "summary": "Spouses of H1B workers who rely on H-4 Employment Authorization Documents (EADs) under eligibility category (c)(26) face a heightened risk of interruptions in their work authorization",
+      "categories": [
+        "h1b"
+      ],
+      "actionable": false
+    },
     {
       "title": "Domestic and International Travel Visa Advisory for Non-U.S. Citizens",
       "url": "https://wolfsdorf.com/domestic-and-international-travel-visa-advisory-for-non-u-s-citizens/",
@@ -497,18 +533,6 @@
       "actionable": false
     },
     {
-      "title": "Potential Federal Shutdown Could Disrupt DOL Immigration Filings: Employer Action Guide",
-      "url": "https://wolfsdorf.com/potential-federal-shutdown-could-disrupt-dol-immigration-filings-employer-action-guide/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-12-08T16:56:34+00:00",
-      "summary": "Overview Federal funding is set to expire at the end of Friday, December 11",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
       "title": "I plan to file an I-485 application for adjustment of status, but I do not know which birth or marriage documents are available from my home country. Where can I find this information?",
       "url": "https://www.murthy.com/2026/12/08/i-plan-to-file-an-i-485-application-for-adjustment-of-status-but-i-do-not-know-which-birth-or-marriage-documents-are-available-from-my-home-country-where-can-i-find-this-information/",
       "source": "rss:murthy_law",
@@ -587,18 +611,6 @@
       "source_trust": "official",
       "published_at": "2026-12-04T20:26:38+00:00",
       "summary": "U.S",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Premium Processing Proposal Clears Review",
-      "url": "https://www.murthy.com/2026/12/04/premium-processing-proposal-clears-review/",
-      "source": "rss:murthy_law",
-      "source_trust": "analysis",
-      "published_at": "2026-12-04T18:50:28+00:00",
-      "summary": "DHS\u2019s proposal to change premium processing timelines cleared White House review Dec",
       "categories": [
         "general"
       ],
