@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-17T15:03:19.472008+00:00",
-  "count": 438,
+  "generated_at": "2026-12-17T20:32:45.219173+00:00",
+  "count": 437,
   "source_count": 10,
   "items": [
+    {
+      "title": "WR Immigration News Digest",
+      "url": "https://wolfsdorf.com/wr-immigration-news-digest-20261217/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-17T20:24:45+00:00",
+      "summary": "For audio listeners, you can listen to our audio version of the News Digest here",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "Federal Court Blocks Trump Rule that Would Fast-Track Deportations",
       "url": "https://www.americanimmigrationcouncil.org/press-release/federal-court-blocks-trump-rule-that-would-fast-track-deportations/",
@@ -473,18 +485,6 @@
       "actionable": false
     },
     {
-      "title": "WR Immigration News Digest",
-      "url": "https://wolfsdorf.com/wr-immigration-news-digest-20261210/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-12-10T18:32:31+00:00",
-      "summary": "For audio listeners, you can listen to our audio version of the News Digest here",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
       "title": "DHS Terminates Temporary Protected Status for Lebanon",
       "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-temporary-protected-status-for-lebanon",
       "source": "rss:uscis_news",
@@ -505,18 +505,6 @@
       "summary": "U.S",
       "categories": [
         "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Rapid-Fire Wednesdays Podcast | December Visa Bulletin, Lebanon TPS & Student Worksite Visits",
-      "url": "https://wolfsdorf.com/rapid-fire-wednesdays-podcast-december-visa-bulletin-lebanon-tps-student-worksite-visits/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-12-09T21:02:31+00:00",
-      "summary": "The transcript version of our weekly Q&A for corporate immigration professionals",
-      "categories": [
-        "green_card"
       ],
       "actionable": false
     },
