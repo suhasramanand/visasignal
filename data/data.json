@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-16T23:01:44.056034+00:00",
+  "generated_at": "2026-12-17T05:46:34.907797+00:00",
   "count": 437,
   "source_count": 10,
   "items": [
+    {
+      "title": "Federal Court Blocks Trump Rule that Would Fast-Track Deportations",
+      "url": "https://www.americanimmigrationcouncil.org/press-release/federal-court-blocks-trump-rule-that-would-fast-track-deportations/",
+      "source": "rss:american_immigration_council",
+      "source_trust": "analysis",
+      "published_at": "2026-12-17T01:11:07+00:00",
+      "summary": "Ruling Preserves Critical Safeguards Against Wrongful Deportation Dec",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "Rapid-Fire Wednesdays Podcast | Prevailing Wage Changes, Address Reporting & Lebanon TPS",
       "url": "https://wolfsdorf.com/rapid-fire-wednesdays-podcast-prevailing-wage-changes-address-reporting-lebanon-tps/",
@@ -985,18 +997,6 @@
       "summary": "U.S",
       "categories": [
         "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "New Lawsuit Challenges Trump-Vance Administration Policies Threatening Green Card Applicants with Family Separation",
-      "url": "https://www.americanimmigrationcouncil.org/press-release/lawsuit-challenges-uscis-green-card-policies-separate-families/",
-      "source": "rss:american_immigration_council",
-      "source_trust": "analysis",
-      "published_at": "2026-10-05T18:59:21+00:00",
-      "summary": "USCIS Policies Upend Decades of Practice, Penalizing Eligible Immigrants for Seeking Permanent Residence from Within the United States Boston \u2014 Immigrant families, workers, educators, unions, and immigrant rights organizations filed a lawsuit today, challenging two Trump-Vance administration policie",
-      "categories": [
-        "green_card"
       ],
       "actionable": false
     },
