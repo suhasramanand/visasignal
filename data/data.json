@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T05:46:34.907797+00:00",
-  "count": 437,
+  "generated_at": "2026-12-17T15:03:19.472008+00:00",
+  "count": 438,
   "source_count": 10,
   "items": [
     {
@@ -10,6 +10,18 @@
       "source_trust": "analysis",
       "published_at": "2026-12-17T01:11:07+00:00",
       "summary": "Ruling Preserves Critical Safeguards Against Wrongful Deportation Dec",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Termination of the Designation of Sudan for Temporary Protected Status",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status",
+      "source": "federal_register:uscis_rules",
+      "source_trust": "official",
+      "published_at": "2026-12-17",
+      "summary": "Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Sudan for Temporary Protected Status",
       "categories": [
         "general"
       ],
