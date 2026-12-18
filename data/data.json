@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-17T20:32:45.219173+00:00",
-  "count": 437,
+  "generated_at": "2026-12-18T05:15:28.599996+00:00",
+  "count": 439,
   "source_count": 10,
   "items": [
+    {
+      "title": "Measuring Belonging with Youth in the Justice System",
+      "url": "https://www.americanimmigrationcouncil.org/case-studies/measuring-belonging-youth-justice/",
+      "source": "rss:american_immigration_council",
+      "source_trust": "analysis",
+      "published_at": "2026-12-17T23:02:27+00:00",
+      "summary": "A youth justice program in central Wisconsin is using the Belonging Barometer to measure community connection and better understand the challenges facing young people in the justice system",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "DHS Terminates Lebanon and Sudan TPS Plus Venezuela TPS Update",
+      "url": "https://wolfsdorf.com/dhs-terminates-lebanon-and-sudan-tps-plus-venezuela-tps-update/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-17T21:39:59+00:00",
+      "summary": "Termination of Lebanon TPS On December 14, 2026 DHS posted a Federal Register notice announcing the termination of TPS for Lebanon and noted that all TPS benefits will end on February 12, 2027",
+      "categories": [
+        "general"
+      ],
+      "actionable": true
+    },
     {
       "title": "WR Immigration News Digest",
       "url": "https://wolfsdorf.com/wr-immigration-news-digest-20261217/",
@@ -10,6 +34,18 @@
       "source_trust": "analysis",
       "published_at": "2026-12-17T20:24:45+00:00",
       "summary": "For audio listeners, you can listen to our audio version of the News Digest here",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
+      "url": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
+      "source": "rss:uscis_alerts",
+      "source_trust": "official",
+      "published_at": "2026-12-17T19:07:43+00:00",
+      "summary": "Today, U.S",
       "categories": [
         "general"
       ],
@@ -927,18 +963,6 @@
         "general"
       ],
       "actionable": true
-    },
-    {
-      "title": "Ren\u00e9e Good\u2019s Family Files Lawsuits Challenging Federal Immunity as ICE Shootings Continue",
-      "url": "https://www.americanimmigrationcouncil.org/enforcement/interior-enforcement/renee-good-lawsuit-ice-shooting-immunity/",
-      "source": "rss:american_immigration_council",
-      "source_trust": "analysis",
-      "published_at": "2026-10-13T21:18:19+00:00",
-      "summary": "The increasingly violent reality of the Trump administration\u2019s mass deportation agenda came into sharp focus again last week when plainclothes ICE officers opened fire on a car in New York City within seconds of surrounding the vehicle, wounding 28-year-old Oscar Belgal while his terrified 5-year-ol",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
     },
     {
       "title": "Justice Department Moves to Strip Citizenship from 40 Criminals in Largest Single-Period Filing Under the Trump Administration",
