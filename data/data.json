@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-18T05:15:28.599996+00:00",
-  "count": 439,
+  "generated_at": "2026-12-18T14:58:47.626877+00:00",
+  "count": 433,
   "source_count": 10,
   "items": [
+    {
+      "title": "NewsFlash! USCIS Publishes Updated Form N-400 Collecting Social Media Information",
+      "url": "https://www.murthy.com/2026/12/18/newsflash-uscis-publishes-updated-form-n-400-collecting-social-media-information/",
+      "source": "rss:murthy_law",
+      "source_trust": "analysis",
+      "published_at": "2026-12-18T13:53:25+00:00",
+      "summary": "On December 17, 2026, U.S",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "Measuring Belonging with Youth in the Justice System",
       "url": "https://www.americanimmigrationcouncil.org/case-studies/measuring-belonging-youth-justice/",
@@ -613,18 +625,6 @@
       "summary": "Individual U.S",
       "categories": [
         "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "DOL OIG Announces H1B and PERM Audit",
-      "url": "https://www.murthy.com/2026/12/05/dol-oig-announces-h1b-and-perm-audit/",
-      "source": "rss:murthy_law",
-      "source_trust": "analysis",
-      "published_at": "2026-12-05T18:50:48+00:00",
-      "summary": "On December 4, DOL OIG announced an audit targeting potential fraud and abuse in the H1B and PERM programs, with a focus on protecting U.S",
-      "categories": [
-        "h1b"
       ],
       "actionable": false
     },
@@ -4797,84 +4797,12 @@
       "actionable": false
     },
     {
-      "title": "USCIS Changes Filing Location for Form I-907 for Pending Form I-140",
-      "url": "https://www.uscis.gov/newsroom/alerts/uscis-changes-filing-location-for-form-i-907-for-pending-form-i-140",
-      "source": "rss:uscis_alerts",
-      "source_trust": "official",
-      "published_at": "2023-12-13T19:56:46+00:00",
-      "summary": "U.S",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "USCIS Reaches Fiscal Year 2024 H-1B Cap",
-      "url": "https://www.uscis.gov/newsroom/alerts/uscis-reaches-fiscal-year-2024-h-1b-cap",
-      "source": "rss:uscis_alerts",
-      "source_trust": "official",
-      "published_at": "2023-12-13T16:19:06+00:00",
-      "summary": "USCIS has received a sufficient number of petitions needed to reach the congressionally mandated 65,000 H-1B visa regular cap and the 20,000 H-1B visa U.S",
-      "categories": [
-        "h1b"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "DHS Publishes Federal Register Notice Announcing the Extensions of Re-Registration Periods for Temporary Protected Status for El Salvador, Haiti, Honduras, Nepal, Nicaragua and Sudan",
-      "url": "https://www.uscis.gov/newsroom/news-releases/dhs-publishes-federal-register-notice-announcing-the-extensions-of-re-registration-periods-for",
-      "source": "rss:uscis_news",
-      "source_trust": "official",
-      "published_at": "2023-12-13T14:51:12+00:00",
-      "summary": "Consistent with its September announcement, the Department of Homeland Security today published a\u00a0Federal Register notice reiterating the extensions of the periods to re-register for Temporary Protected Status (TPS) under the existing designations of El Salvador, Haiti, Honduras, Nepal, Nicaragua, a",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "USCIS Updates Guidance and Clarifies Policy on Family-Based Conditional Permanent Residence",
-      "url": "https://www.uscis.gov/newsroom/alerts/uscis-updates-guidance-and-clarifies-policy-on-family-based-conditional-permanent-residence",
-      "source": "rss:uscis_alerts",
-      "source_trust": "official",
-      "published_at": "2023-12-12T14:27:10+00:00",
-      "summary": "U.S",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
       "title": "Immigrant Visas",
       "url": "https://www.federalregister.gov/documents/2023/12/07/2023-26907/immigrant-visas",
       "source": "federal_register:state_dept_rules",
       "source_trust": "official",
       "published_at": "2023-12-07",
       "summary": "The Department of State (\"Department\") is amending its regulation governing immigrant visas by removing the section which allows a consular officer to conduct an informal evaluation of the family members of an immigrant visa applicant to identify potential grounds of ineligibility",
-      "categories": [
-        "green_card"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Tampa Asylum Office Moving to New Location",
-      "url": "https://www.uscis.gov/newsroom/alerts/tampa-asylum-office-moving-to-new-location",
-      "source": "rss:uscis_alerts",
-      "source_trust": "official",
-      "published_at": "2023-11-27T17:41:30+00:00",
-      "summary": "USCIS\u2019 Tampa Asylum Office is moving to a new location.",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "USCIS Expands myProgress to Form I-485 and Form I-821",
-      "url": "https://www.uscis.gov/newsroom/alerts/uscis-expands-myprogress-to-form-i-485-and-form-i-821",
-      "source": "rss:uscis_alerts",
-      "source_trust": "official",
-      "published_at": "2023-11-21T18:15:00+00:00",
-      "summary": "U.S",
       "categories": [
         "green_card"
       ],
