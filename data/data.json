@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-18T14:58:47.626877+00:00",
+  "generated_at": "2026-12-18T20:30:13.848805+00:00",
   "count": 433,
   "source_count": 10,
   "items": [
+    {
+      "title": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
+      "url": "https://www.uscis.gov/newsroom/news-releases/department-of-justice-files-case-in-us-alien-terrorist-removal-court-to-deport-iraqi-alien-who-led",
+      "source": "rss:uscis_news",
+      "source_trust": "official",
+      "published_at": "2026-12-18T19:16:54+00:00",
+      "summary": "Ali Taha Hassan Al-Nisani came to the United States as a refugee in 2009",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Weekly Immigration News: New Form N-400 Asks for Five Years of Social Media Accounts",
+      "url": "https://citizenpath.com/immigration-news/",
+      "source": "rss:citizenpath",
+      "source_trust": "analysis",
+      "published_at": "2026-12-18T15:32:32+00:00",
+      "summary": "Stay informed with our weekly immigration news roundup covering USCIS policy changes, court rulings, and other stories affecting immigrants.\u2026 Continue Reading \u2192 The post Weekly Immigration News: New Form N-400 Asks for Five Years of Social Media Accounts appeared first on CitizenPath .",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "NewsFlash! USCIS Publishes Updated Form N-400 Collecting Social Media Information",
       "url": "https://www.murthy.com/2026/12/18/newsflash-uscis-publishes-updated-form-n-400-collecting-social-media-information/",
@@ -196,18 +220,6 @@
       "actionable": false
     },
     {
-      "title": "Malaysia: MDEC Expatriate Portal Transition Postponed; Reminder to Complete MyNext Onboarding",
-      "url": "https://wolfsdorf.com/malaysia-mdec-expatriate-portal-transition-postponed-reminder-to-complete-mynext-onboarding/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-12-15T20:17:29+00:00",
-      "summary": "Malaysia: MDEC Expatriate Portal Transition Postponed; Reminder to Complete MyNext Onboarding The post Malaysia: MDEC Expatriate Portal Transition Postponed; Reminder to Complete MyNext Onboarding appeared first on WR Immigration .",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
       "title": "Malaysia: Visa Exemption for Indian Nationals Ends on December 31, 2026",
       "url": "https://wolfsdorf.com/malaysia-visa-exemption-for-indian-nationals-ends-on-december-31-2026/",
       "source": "rss:wr_immigration",
@@ -365,6 +377,18 @@
       "actionable": false
     },
     {
+      "title": "Malaysia: Reminder to Complete MyNext Onboarding",
+      "url": "https://wolfsdorf.com/malaysia-mdec-expatriate-portal-transition-postponed-reminder-to-complete-mynext-onboarding/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-14T20:17:29+00:00",
+      "summary": "Malaysia: Reminder to Complete MyNext Onboarding The post Malaysia: Reminder to Complete MyNext Onboarding appeared first on WR Immigration .",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
       "title": "NewsFlash! DHS Proposes Changes to Premium Processing Timeframes and Fee Retention",
       "url": "https://www.murthy.com/2026/12/14/newsflash-dhs-proposes-changes-to-premium-processing-timeframes-and-fee-retention/",
       "source": "rss:murthy_law",
@@ -435,18 +459,6 @@
         "h1b"
       ],
       "actionable": true
-    },
-    {
-      "title": "Weekly Immigration News: Court Orders a Second Look at 44,000 Refused Immigrant Visas by March 19",
-      "url": "https://citizenpath.com/immigration-news/",
-      "source": "rss:citizenpath",
-      "source_trust": "analysis",
-      "published_at": "2026-12-11T17:13:00+00:00",
-      "summary": "Stay informed with our weekly immigration news roundup covering USCIS policy changes, court rulings, and other stories affecting immigrants.\u2026 Continue Reading \u2192 The post Weekly Immigration News: Court Orders a Second Look at 44,000 Refused Immigrant Visas by March 19 appeared first on CitizenPath .",
-      "categories": [
-        "green_card"
-      ],
-      "actionable": false
     },
     {
       "title": "The Immigration Brief Podcast | The Proposed PERM Labor Certification Overhaul",
@@ -4494,18 +4506,6 @@
         "general"
       ],
       "actionable": true
-    },
-    {
-      "title": "USCIS Announces Filing Location Change for Certain Employment-Based I-485 and Related Forms",
-      "url": "https://www.uscis.gov/newsroom/alerts/uscis-announces-filing-location-change-for-certain-employment-based-i-485-and-related-forms",
-      "source": "rss:uscis_alerts",
-      "source_trust": "official",
-      "published_at": "2024-03-29T12:47:32+00:00",
-      "summary": "On, April 1, 2024, U.S",
-      "categories": [
-        "green_card"
-      ],
-      "actionable": false
     },
     {
       "title": "New Citizens Will Be Able to Seamlessly Request Social Security Updates",
