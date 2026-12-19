@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-18T20:30:13.848805+00:00",
+  "generated_at": "2026-12-19T05:04:22.823025+00:00",
   "count": 433,
   "source_count": 10,
   "items": [
+    {
+      "title": "NewsFlash! USCIS Issues Policy Manual Guidance on Unlawful Presence Inadmissibility",
+      "url": "https://www.murthy.com/2026/12/18/newsflash-uscis-issues-policy-manual-guidance-on-unlawful-presence-inadmissibility/",
+      "source": "rss:murthy_law",
+      "source_trust": "analysis",
+      "published_at": "2026-12-18T22:06:09+00:00",
+      "summary": "On December 18, 2026, U.S",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
       "url": "https://www.uscis.gov/newsroom/news-releases/department-of-justice-files-case-in-us-alien-terrorist-removal-court-to-deport-iraqi-alien-who-led",
@@ -625,18 +637,6 @@
       "summary": "Green card abandonment can happen even when every trip abroad is under six months",
       "categories": [
         "green_card"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "New on 2026 Form 1040: Citizenship Question",
-      "url": "https://www.murthy.com/2026/12/07/new-on-2026-form-1040-citizenship-question/",
-      "source": "rss:murthy_law",
-      "source_trust": "analysis",
-      "published_at": "2026-12-07T19:10:20+00:00",
-      "summary": "Individual U.S",
-      "categories": [
-        "general"
       ],
       "actionable": false
     },
