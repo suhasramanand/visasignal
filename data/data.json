@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-20T23:29:46.797696+00:00",
+  "generated_at": "2026-12-21T05:31:46.195039+00:00",
   "count": 433,
   "source_count": 10,
   "items": [
+    {
+      "title": "Trump Escalates Mass Delegalization by Targeting Somalia Refugees",
+      "url": "https://www.americanimmigrationcouncil.org/press-release/trump-somalia-refugee-deportations/",
+      "source": "rss:american_immigration_council",
+      "source_trust": "analysis",
+      "published_at": "2026-12-21T04:21:06+00:00",
+      "summary": "Dec",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "NewsFlash! USCIS Issues Policy Manual Guidance on Unlawful Presence Inadmissibility",
       "url": "https://www.murthy.com/2026/12/18/newsflash-uscis-issues-policy-manual-guidance-on-unlawful-presence-inadmissibility/",
@@ -863,18 +875,6 @@
       "source_trust": "official",
       "published_at": "2026-10-26T15:44:18+00:00",
       "summary": "On Sept",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "In Major Setback for Due Process, Fifth Circuit Ruling Denies Immigrants the Opportunity to Challenge Their Detention",
-      "url": "https://www.americanimmigrationcouncil.org/press-release/fifth-circuit-immigration-detention-ruling-major-setback-due-process/",
-      "source": "rss:american_immigration_council",
-      "source_trust": "analysis",
-      "published_at": "2026-10-23T18:22:08+00:00",
-      "summary": "Oct 23 Friday, Washington DC \u2014 In response to today\u2019s U.S",
       "categories": [
         "general"
       ],
