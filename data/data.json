@@ -1,19 +1,45 @@
 {
-  "generated_at": "2026-12-22T11:30:30.601945+00:00",
+  "generated_at": "2026-12-22T19:16:18.659074+00:00",
   "count": 434,
   "source_count": 10,
   "items": [
     {
-      "title": "What Employers Should Expect with ICE Curricular Practical Training (CPT) Site Visits",
-      "url": "https://wolfsdorf.com/what-employers-should-expect-with-ice-curricular-practical-training-cpt-site-visits/",
+      "title": "NewsFlash! HSI and USCIS Detail STEM OPT Compliance Sweep in National Capital Region",
+      "url": "https://www.murthy.com/2026/12/22/newsflash-hsi-and-uscis-detail-stem-opt-compliance-sweep-in-national-capital-region/",
+      "source": "rss:murthy_law",
+      "source_trust": "analysis",
+      "published_at": "2026-12-22T15:09:14+00:00",
+      "summary": "On December 21, 2026, U.S",
+      "categories": [
+        "stem_opt",
+        "opt"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Your Path to U.S. Citizenship Depends on Where You Start",
+      "url": "https://citizenpath.com/path-to-citizenship/",
+      "source": "rss:citizenpath",
+      "source_trust": "analysis",
+      "published_at": "2026-12-22T14:00:00+00:00",
+      "summary": "Most paths to citizenship start with a green card",
+      "categories": [
+        "green_card"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "What Employers Should Expect with ICE Curricular Practical Training (CPT)and STEM Optional Practical Training (OPT) Site Visits",
+      "url": "https://wolfsdorf.com/what-employers-should-expect-with-ice-curricular-practical-training-cpt-and-stem-optional-practical-training-opt-site-visits/",
       "source": "rss:wr_immigration",
       "source_trust": "analysis",
       "published_at": "2026-12-21T20:51:26+00:00",
-      "summary": "At a Glance Existing CPT requirements remain in effect: A federal court\u2019s order blocking SEVP\u2019s August restrictions did not suspend enforcement of the underlying rules",
+      "summary": "At a Glance Recent enforcement involved both site visits and I-9 audits: ICE reported visits to 16 STEM OPT employers and the collection of nearly 700 Forms I-9",
       "categories": [
-        "f1"
+        "stem_opt",
+        "opt"
       ],
-      "actionable": true
+      "actionable": false
     },
     {
       "title": "HSI, USCIS, Interagency Partners Conduct STEM OPT Compliance Operation in National Capital Region",
@@ -426,12 +452,12 @@
       "actionable": false
     },
     {
-      "title": "Malaysia: Reminder to Complete MyNext Onboarding",
+      "title": "Malaysia: New Foreign Talent Management System (FTMS) Launched",
       "url": "https://wolfsdorf.com/malaysia-mdec-expatriate-portal-transition-postponed-reminder-to-complete-mynext-onboarding/",
       "source": "rss:wr_immigration",
       "source_trust": "analysis",
       "published_at": "2026-12-14T20:17:29+00:00",
-      "summary": "Malaysia: Reminder to Complete MyNext Onboarding The post Malaysia: Reminder to Complete MyNext Onboarding appeared first on WR Immigration .",
+      "summary": "Malaysia: Reminder to Complete MyNext Onboarding The post Malaysia: New Foreign Talent Management System (FTMS) Launched appeared first on WR Immigration .",
       "categories": [
         "general"
       ],
@@ -642,18 +668,6 @@
       "actionable": false
     },
     {
-      "title": "I plan to file an I-485 application for adjustment of status, but I do not know which birth or marriage documents are available from my home country. Where can I find this information?",
-      "url": "https://www.murthy.com/2026/12/08/i-plan-to-file-an-i-485-application-for-adjustment-of-status-but-i-do-not-know-which-birth-or-marriage-documents-are-available-from-my-home-country-where-can-i-find-this-information/",
-      "source": "rss:murthy_law",
-      "source_trust": "analysis",
-      "published_at": "2026-12-08T14:44:36+00:00",
-      "summary": "Answer The U.S",
-      "categories": [
-        "green_card"
-      ],
-      "actionable": false
-    },
-    {
       "title": "Avoiding Green Card Abandonment: How Much Time Abroad Is Too Much?",
       "url": "https://citizenpath.com/green-card-abandonment-risks-travel-abroad/",
       "source": "rss:citizenpath",
@@ -794,18 +808,6 @@
       "summary": "Tax resident status is not your immigration status",
       "categories": [
         "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "K-1 Visa to Green Card: How Adjustment of Status Through a K-1 Works",
-      "url": "https://citizenpath.com/adjustment-of-status-k-1-visa-entry/",
-      "source": "rss:citizenpath",
-      "source_trust": "analysis",
-      "published_at": "2026-11-10T14:00:00+00:00",
-      "summary": "Adjustment of status through a K-1 visa starts with Form I-485 after your wedding",
-      "categories": [
-        "green_card"
       ],
       "actionable": false
     },
