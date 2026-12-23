@@ -1,8 +1,56 @@
 {
-  "generated_at": "2026-12-23T11:26:13.366523+00:00",
+  "generated_at": "2026-12-23T18:58:02.940333+00:00",
   "count": 434,
   "source_count": 10,
   "items": [
+    {
+      "title": "USCIS May Re-Validate Advance Parole After an I-485 Denial Is Reversed",
+      "url": "https://www.murthy.com/2026/12/23/uscis-may-re-validate-advance-parole-after-an-i-485-denial-is-reversed/",
+      "source": "rss:murthy_law",
+      "source_trust": "analysis",
+      "published_at": "2026-12-23T18:25:15+00:00",
+      "summary": "Based on recent development, USCIS may in some instances re-validate an approved Advance Parole (AP) if an I-485 denial is reversed, even after stating the AP was invalid",
+      "categories": [
+        "green_card"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Reclaiming H1B Time Spent Abroad",
+      "url": "https://www.murthy.com/2026/12/23/reclaiming-h1b-time-spent-abroad/",
+      "source": "rss:murthy_law",
+      "source_trust": "analysis",
+      "published_at": "2026-12-23T18:18:40+00:00",
+      "summary": "Most H1B workers are subject to a six-year limit on their H1B admission, although eligible time spent abroad may be recaptured",
+      "categories": [
+        "h1b"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "The Immigration Brief Podcast | New Prevailing Wage Rule",
+      "url": "https://wolfsdorf.com/the-immigration-brief-podcast-new-prevailing-wage-rule/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-23T17:52:12+00:00",
+      "summary": "A recap of our podcast covering key U.S",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "DHS Confirms EB-5 Investment Increase Effective January 1, 2027",
+      "url": "https://wolfsdorf.com/dhs-confirms-eb-5-investment-increase-effective-january-1-2027/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-23T17:25:17+00:00",
+      "summary": "The U.S",
+      "categories": [
+        "green_card"
+      ],
+      "actionable": false
+    },
     {
       "title": "January 2027 Visa Bulletin",
       "url": "https://www.murthy.com/2026/12/22/january-2027-visa-bulletin/",
@@ -475,18 +523,6 @@
       "actionable": false
     },
     {
-      "title": "United Kingdom: Statement of Changes Published to Implement First Phase of New Earned Settlement Rules",
-      "url": "https://wolfsdorf.com/united-kingdom-statement-of-changes-published-to-implement-first-phase-of-new-earned-settlement-rules/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-12-15T19:08:43+00:00",
-      "summary": "United Kingdom: Statement of Changes Published to Implement First Phase of New Earned Settlement Rules The post United Kingdom: Statement of Changes Published to Implement First Phase of New Earned Settlement Rules appeared first on WR Immigration .",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
       "title": "I have an EB3 I-140 petition, but I am not yet eligible to file an I-485 application for adjustment of status. I have only one year left in L-1 status. What are my options?",
       "url": "https://www.murthy.com/2026/12/15/i-have-an-eb3-i-140-petition-but-i-am-not-yet-eligible-to-file-an-i-485-application-for-adjustment-of-status-i-have-only-one-year-left-in-l-1-status-what-are-my-options/",
       "source": "rss:murthy_law",
@@ -506,18 +542,6 @@
       "source_trust": "analysis",
       "published_at": "2026-12-15T14:00:00+00:00",
       "summary": "Find where to book a U.S",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Malaysia: New Foreign Talent Management System (FTMS) Launched",
-      "url": "https://wolfsdorf.com/malaysia-mdec-expatriate-portal-transition-postponed-reminder-to-complete-mynext-onboarding/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-12-14T20:17:29+00:00",
-      "summary": "Malaysia: Reminder to Complete MyNext Onboarding The post Malaysia: New Foreign Talent Management System (FTMS) Launched appeared first on WR Immigration .",
       "categories": [
         "general"
       ],
@@ -570,30 +594,6 @@
         "general"
       ],
       "actionable": false
-    },
-    {
-      "title": "New Consular Visa Vetting Criteria Under White House Proclamation",
-      "url": "https://www.murthy.com/2026/12/11/new-consular-visa-vetting-criteria-under-white-house-proclamation/",
-      "source": "rss:murthy_law",
-      "source_trust": "analysis",
-      "published_at": "2026-12-11T15:23:56+00:00",
-      "summary": "Under the Dec",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "NewsFlash! DOL Issues Final Rule Increasing Prevailing Wage Levels for H1B, H1B1, E-3, and PERM",
-      "url": "https://www.murthy.com/2026/12/11/newsflash-dol-issues-final-rule-increasing-prevailing-wage-levels-for-h1b-h1b1-e-3-and-perm/",
-      "source": "rss:murthy_law",
-      "source_trust": "analysis",
-      "published_at": "2026-12-11T14:40:28+00:00",
-      "summary": "Today, December 11, 2026, the U.S",
-      "categories": [
-        "h1b"
-      ],
-      "actionable": true
     },
     {
       "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
