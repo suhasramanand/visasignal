@@ -1,9 +1,9 @@
 {
-  "release_tag": "2026-12-20",
-  "release_published_at": "2026-12-20T10:30:20Z",
-  "release_age_hours": 101.2,
-  "stale": true,
-  "fetched_at": "2026-12-24T15:40:35.818351+00:00",
+  "release_tag": "2026-12-24",
+  "release_published_at": "2026-12-24T20:28:45Z",
+  "release_age_hours": 0.8,
+  "stale": false,
+  "fetched_at": "2026-12-24T21:16:34.792394+00:00",
   "data_source": "github.com/jzebedee/uscis (daily scrape, not official USCIS API)",
   "highlights": [
     {

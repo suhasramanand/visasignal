@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-24T15:40:34.942495+00:00",
-  "count": 434,
+  "generated_at": "2026-12-24T21:16:33.974385+00:00",
+  "count": 435,
   "source_count": 10,
   "items": [
+    {
+      "title": "Adjustment of the EB-5 Minimum Investment Amounts",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+      "source": "federal_register:uscis_rules",
+      "source_trust": "official",
+      "published_at": "2026-12-28",
+      "summary": "The Department of Homeland Security (DHS or the Department), U.S",
+      "categories": [
+        "green_card"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Chatting with Charlie | December 2026 EB-5 Investor Outlook",
+      "url": "https://wolfsdorf.com/chatting-with-charlie-december-2026-eb-5-investor-outlook/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-24T21:01:08+00:00",
+      "summary": "A recap of our latest EB-5 Investor Outlook discussion for investors and immigration professionals",
+      "categories": [
+        "green_card"
+      ],
+      "actionable": false
+    },
     {
       "title": "EB-5 Demand Hits Record High as Approval Rates Plummet and Backlogs Surge",
       "url": "https://wolfsdorf.com/eb-5-demand-hits-record-high-as-approval-rates-plummet-and-backlogs-surge/",
@@ -507,18 +531,6 @@
       "summary": "Australia: Business Visitor Visas Now Subject to Mandatory \u201cNo Further Stay\u201d Condition The post Australia: Business Visitor Visas Now Subject to Mandatory \u201cNo Further Stay\u201d Condition appeared first on WR Immigration .",
       "categories": [
         "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "China: 2-Year Extension of Visa Waiver Policy Announced",
-      "url": "https://wolfsdorf.com/china-2-year-extension-of-visa-waiver-policy-announced/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-12-15T19:38:30+00:00",
-      "summary": "China: 2-Year Extension of Visa Waiver Policy Announced The post China: 2-Year Extension of Visa Waiver Policy Announced appeared first on WR Immigration .",
-      "categories": [
-        "travel_entry"
       ],
       "actionable": false
     },
