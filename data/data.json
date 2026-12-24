@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-23T18:58:02.940333+00:00",
+  "generated_at": "2026-12-24T00:17:14.212165+00:00",
   "count": 434,
   "source_count": 10,
   "items": [
+    {
+      "title": "EB-5 Demand Hits Record High as Approval Rates Plummet and Backlogs Surge",
+      "url": "https://wolfsdorf.com/eb-5-demand-hits-record-high-as-approval-rates-plummet-and-backlogs-surge/",
+      "source": "rss:wr_immigration",
+      "source_trust": "analysis",
+      "published_at": "2026-12-23T21:51:54+00:00",
+      "summary": "Five Things EB-5 Investors Need to Know The Issue New USCIS data analyzed by Invest in the USA (IIUSA) reveals unprecedented demand for EB-5 green cards, record-breaking investment and increasingly challenging adjudications",
+      "categories": [
+        "green_card"
+      ],
+      "actionable": false
+    },
     {
       "title": "USCIS May Re-Validate Advance Parole After an I-485 Denial Is Reversed",
       "url": "https://www.murthy.com/2026/12/23/uscis-may-re-validate-advance-parole-after-an-i-485-denial-is-reversed/",
@@ -507,18 +519,6 @@
       "summary": "China: 2-Year Extension of Visa Waiver Policy Announced The post China: 2-Year Extension of Visa Waiver Policy Announced appeared first on WR Immigration .",
       "categories": [
         "travel_entry"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "United Kingdom: Several SOC Codes to Be Removed from the Temporary Shortage List",
-      "url": "https://wolfsdorf.com/united-kingdom-several-soc-codes-to-be-removed-from-the-temporary-shortage-list/",
-      "source": "rss:wr_immigration",
-      "source_trust": "analysis",
-      "published_at": "2026-12-15T19:19:19+00:00",
-      "summary": "United Kingdom: Several SOC Codes to Be Removed from the Temporary Shortage List The post United Kingdom: Several SOC Codes to Be Removed from the Temporary Shortage List appeared first on WR Immigration .",
-      "categories": [
-        "general"
       ],
       "actionable": false
     },
