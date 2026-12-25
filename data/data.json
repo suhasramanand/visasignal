@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:41:33.471125+00:00",
+  "generated_at": "2026-12-25T21:18:03.353504+00:00",
   "count": 435,
   "source_count": 10,
   "items": [
@@ -12,6 +12,18 @@
       "summary": "The Department of Homeland Security (DHS or the Department), U.S",
       "categories": [
         "green_card"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Weekly Immigration News: USCIS Denied Half of the Advance Parole Requests It Decided in 2026",
+      "url": "https://citizenpath.com/immigration-news/",
+      "source": "rss:citizenpath",
+      "source_trust": "analysis",
+      "published_at": "2026-12-25T16:44:00+00:00",
+      "summary": "Stay informed with our weekly immigration news roundup covering USCIS policy changes, court rulings, and other stories affecting immigrants.\u2026 Continue Reading \u2192 The post Weekly Immigration News: USCIS Denied Half of the Advance Parole Requests It Decided in 2026 appeared first on CitizenPath .",
+      "categories": [
+        "general"
       ],
       "actionable": false
     },
@@ -229,18 +241,6 @@
       "source_trust": "official",
       "published_at": "2026-12-18T19:16:54+00:00",
       "summary": "Ali Taha Hassan Al-Nisani came to the United States as a refugee in 2009",
-      "categories": [
-        "general"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Weekly Immigration News: New Form N-400 Asks for Five Years of Social Media Accounts",
-      "url": "https://citizenpath.com/immigration-news/",
-      "source": "rss:citizenpath",
-      "source_trust": "analysis",
-      "published_at": "2026-12-18T15:32:32+00:00",
-      "summary": "Stay informed with our weekly immigration news roundup covering USCIS policy changes, court rulings, and other stories affecting immigrants.\u2026 Continue Reading \u2192 The post Weekly Immigration News: New Form N-400 Asks for Five Years of Social Media Accounts appeared first on CitizenPath .",
       "categories": [
         "general"
       ],
