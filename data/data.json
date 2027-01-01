@@ -1,8 +1,20 @@
 {
-  "generated_at": "2027-01-01T01:22:34.726293+00:00",
-  "count": 436,
+  "generated_at": "2027-01-01T12:44:57.715608+00:00",
+  "count": 437,
   "source_count": 10,
   "items": [
+    {
+      "title": "Extension of Ukraine Designation for Temporary Protected Status",
+      "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26671/extension-of-ukraine-designation-for-temporary-protected-status",
+      "source": "federal_register:uscis_rules",
+      "source_trust": "official",
+      "published_at": "2027-01-04",
+      "summary": "The designation of Ukraine for Temporary Protected Status (TPS), which was set to expire on October 19, 2026, is automatically extended to April 19, 2027",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
     {
       "title": "How and Why Employees and Employers Can Comment on the Proposed PERM Rule",
       "url": "https://www.murthy.com/2026/12/30/how-and-why-employees-and-employers-can-comment-on-the-proposed-perm-rule/",
