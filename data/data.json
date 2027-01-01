@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:44:57.715608+00:00",
+  "generated_at": "2027-01-01T22:14:25.269937+00:00",
   "count": 437,
   "source_count": 10,
   "items": [
@@ -10,6 +10,18 @@
       "source_trust": "official",
       "published_at": "2027-01-04",
       "summary": "The designation of Ukraine for Temporary Protected Status (TPS), which was set to expire on October 19, 2026, is automatically extended to April 19, 2027",
+      "categories": [
+        "general"
+      ],
+      "actionable": false
+    },
+    {
+      "title": "Weekly Immigration News: USCIS Spells Out When It Must Share Your Immigration Status",
+      "url": "https://citizenpath.com/immigration-news/",
+      "source": "rss:citizenpath",
+      "source_trust": "analysis",
+      "published_at": "2027-01-01T16:54:00+00:00",
+      "summary": "Stay informed with our weekly immigration news roundup covering USCIS policy changes, court rulings, and other stories affecting immigrants.\u2026 Continue Reading \u2192 The post Weekly Immigration News: USCIS Spells Out When It Must Share Your Immigration Status appeared first on CitizenPath .",
       "categories": [
         "general"
       ],
@@ -84,18 +96,6 @@
       "summary": "The Department of Homeland Security (DHS or the Department), U.S",
       "categories": [
         "green_card"
-      ],
-      "actionable": false
-    },
-    {
-      "title": "Weekly Immigration News: USCIS Denied Half of the Advance Parole Requests It Decided in 2026",
-      "url": "https://citizenpath.com/immigration-news/",
-      "source": "rss:citizenpath",
-      "source_trust": "analysis",
-      "published_at": "2026-12-25T16:44:00+00:00",
-      "summary": "Stay informed with our weekly immigration news roundup covering USCIS policy changes, court rulings, and other stories affecting immigrants.\u2026 Continue Reading \u2192 The post Weekly Immigration News: USCIS Denied Half of the Advance Parole Requests It Decided in 2026 appeared first on CitizenPath .",
-      "categories": [
-        "general"
       ],
       "actionable": false
     },
